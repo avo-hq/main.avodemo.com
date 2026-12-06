@@ -41,3 +41,4 @@ latest-avo.gem
 
 .env
 .cursor
+/node_modules
