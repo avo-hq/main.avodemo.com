@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby "~> 3.3"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", ">= 7.2.0.beta2"
+gem "rails", "~> 8.0.5"
 gem "activestorage"
 gem "actionmailer"
 gem "actioncable"
@@ -20,7 +20,7 @@ gem "sprockets-rails"
 gem 'pg', '>= 0.18', '< 2.0'
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 6.0"
+gem "puma", ">= 7.2.3"
 
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
@@ -53,7 +53,7 @@ gem "bootsnap", require: false
 # gem "sassc-rails"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -78,7 +78,6 @@ group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
-  gem "webdrivers"
 end
 
 # authentication
@@ -94,10 +93,10 @@ gem 'dotenv-rails', groups: [ :development, :test ]
 
 gem "awesome_print"
 
-gem "avo-advanced", "3.33.0", source: "https://packager.dev/avo-hq/"
-gem "avo", "3.33.0"
+gem "avo-advanced", "3.35.2", source: "https://packager.dev/avo-hq/"
+gem "avo", "3.35.2"
 
-gem "view_component", "4.0.0"
+gem "view_component", "4.14.0"
 
 gem "avo-rhino_field", "0.0.16"
 
