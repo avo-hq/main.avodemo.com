@@ -4,6 +4,8 @@ class Avo::Ai::MessagePolicy < Avo::Ai::BasePolicy
   def update? = owner?
   def destroy? = owner?
   def act_on? = owner?
+  # A text file dropped into a chat opens on its Media Library page, which asks this.
+  def download_attachments? = owner?
 
   class Scope < ApplicationPolicy::Scope
     def resolve = user ? scope.where(chat: Avo::Ai::Chat.where(user:)) : scope.none
