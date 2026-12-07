@@ -55,6 +55,7 @@ class Avo::Resources::Post < Avo::BaseResource
     field :body,
       as: :rhino
     field :lexxy_body, as: :lexxy, name: "Lexxy body", always_show: true
+    field :trix_body, as: :trix, name: "Trix body", always_show: true
     field :tags,
       as: :tags,
       # readonly: true,
