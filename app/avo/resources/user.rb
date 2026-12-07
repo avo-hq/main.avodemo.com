@@ -103,7 +103,7 @@ class Avo::Resources::User < Avo::BaseResource
           (record.posts.to_a.size > 0) ? "yes" : "no"
         end
 
-      field :password, as: :password, name: "User Password", required: false, except_on: :forms, help: 'You may verify the password strength <a href="http://www.passwordmeter.com/" target="_blank">here</a>.'
+      field :password, as: :password, name: "User Password", required: false, except_on: :forms, help: 'You may verify the password strength <a href="http://www.passwordmeter.com/" target="_blank">here</a>.'.html_safe
       field :password_confirmation, as: :password, name: "Password confirmation", required: false, only_on: :new
 
       field :dev, as: :heading, label: '<div class="underline uppercase font-bold">DEV</div>', as_html: true
