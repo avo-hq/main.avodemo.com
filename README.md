@@ -18,6 +18,4 @@ bin/dev
 
 ```bash
 bin/dev
-# or
-bin/rails serve
 ```
