@@ -22,8 +22,8 @@ GEM
     avo-authorization (4.5.0)
       avo (>= 4.5.0)
       avo-licensing (>= 4.5.0)
-    avo-calendar_view (4.5.0)
-      avo (>= 4.5.0)
+    avo-calendar_view (4.5.1)
+      avo (>= 4.5.9)
       avo-licensing (>= 4.5.0)
     avo-collaboration (4.5.1)
       avo (>= 4.5.6)
@@ -49,8 +49,8 @@ GEM
     avo-forms (4.5.1)
       avo (>= 4.5.6)
       avo-licensing (>= 4.5.0)
-    avo-http_resource (4.5.0)
-      avo (>= 4.5.0)
+    avo-http_resource (4.5.1)
+      avo (>= 4.5.9)
       avo-licensing (>= 4.5.0)
       httparty
     avo-kanban (4.5.3)
@@ -195,7 +195,7 @@ GEM
       console (~> 1.29)
       fiber-annotation
       io-event (~> 1.21)
-    avo (4.5.8)
+    avo (4.5.9)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
