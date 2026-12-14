@@ -14,6 +14,7 @@ Avo.configure do |config|
   config.appearance = {
     logo: "/img/logo.png",
     picker_layout: :dropdown,
+    themes_enabled: true,
   #   logomark: "/avo-assets/logomark.png",
   #   accent: :brand,
   #   accent_colors: {
