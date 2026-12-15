@@ -28,6 +28,8 @@ default: &default
 cable: &cable
   adapter: sqlite3
   pool: <%= ENV.fetch('RAILS_MAX_THREADS', 5) %>
+  # Wait for a lock instead of raising "database is locked" when two writers broadcast at once.
+  timeout: 5000
   # Scope this database's migration check to its own (empty) path. Schema is
   # loaded from db/cable_schema.rb; without this the cable DB is checked against
   # the primary's db/migrate and every primary migration reads as "pending".
