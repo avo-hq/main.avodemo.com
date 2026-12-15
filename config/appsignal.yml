@@ -1,0 +1,12 @@
+# Push API key and env come from the environment. The name keeps this Avo 3 demo out of the Avo 4 demo's
+# app, which shares the Rails module name (Avodemo7). The ignore list trims bot noise, as on main.
+production:
+  name: "Avodemo 3"
+  ignore_errors:
+    - ActionController::InvalidAuthenticityToken
+    - ActionController::BadRequest
+    - ActionDispatch::Http::MimeNegotiation::InvalidType
+    - ActionDispatch::RemoteIp::IpSpoofAttackError
+    - ActiveRecord::RecordNotFound
+    - ActiveStorage::FileNotFoundError
+    - Encoding::CompatibilityError
