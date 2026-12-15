@@ -6,5 +6,6 @@ production:
     - ActionController::BadRequest
     - ActionDispatch::Http::MimeNegotiation::InvalidType
     - ActionDispatch::RemoteIp::IpSpoofAttackError
+    - ActiveRecord::RecordNotFound
     - ActiveStorage::FileNotFoundError
     - Encoding::CompatibilityError
