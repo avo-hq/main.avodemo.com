@@ -20,6 +20,8 @@ class Avo::Resources::Author < Avo::Core::Resources::Http
       response
     },
     parse_count: -> {
+      raise Avo::HttpError.new response["message"] if response["error"].present?
+
       response["meta"]["count"]
     },
     # Encodes the ID for use in URL helpers. The `model_class_eval` block is executed when the model is defined in memory,
