@@ -42,7 +42,7 @@ class Avo::Kanban::BoardPolicy < ApplicationPolicy
     true
   end
 
-  # explicit_authorization hides an association panel whose policy method is missing.
+  # explicit_authorization hides the Board page's Columns panel and its drag handles without these.
   def view_columns?
     true
   end
