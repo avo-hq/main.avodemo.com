@@ -42,6 +42,15 @@ class Avo::Kanban::BoardPolicy < ApplicationPolicy
     true
   end
 
+  # explicit_authorization hides an association panel whose policy method is missing.
+  def view_columns?
+    true
+  end
+
+  def reorder_columns?
+    true
+  end
+
   class Scope < Scope
     def resolve
       scope.all
