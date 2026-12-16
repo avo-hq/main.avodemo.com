@@ -42,6 +42,15 @@ class Avo::Kanban::BoardPolicy < ApplicationPolicy
     true
   end
 
+  # explicit_authorization hides the Board page's Columns panel and its drag handles without these.
+  def view_columns?
+    true
+  end
+
+  def reorder_columns?
+    true
+  end
+
   class Scope < Scope
     def resolve
       scope.all
