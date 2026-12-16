@@ -12,7 +12,11 @@ class KanbanBoardColumnsTest < ActionDispatch::IntegrationTest
       password: "secreto123",
       roles: {"admin" => true}
     )
-    board = Avo::Kanban::Board.create!(name: "Engineering", allowed_resources: ["Avo::Resources::Issue"], property: "status")
+    board = Avo::Kanban::Board.create!(
+      name: "Engineering",
+      allowed_resources: ["Avo::Resources::Issue"],
+      property: "status"
+    )
     board.columns.create!(name: "In review", value: "review")
 
     get "/avo/resources/boards/#{board.to_param}/columns?turbo_frame=has_many_field_show_columns&view=show"
