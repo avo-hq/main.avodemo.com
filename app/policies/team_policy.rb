@@ -66,6 +66,18 @@ class TeamPolicy < ApplicationPolicy
     true
   end
 
+  def view_admin?
+    true
+  end
+
+  def view_team_members?
+    true
+  end
+
+  def view_reviews?
+    true
+  end
+
   class Scope < Scope
     def resolve
       scope.all
