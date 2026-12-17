@@ -37,8 +37,8 @@ class AssociationPanelsTest < ActionDispatch::IntegrationTest
     end
   end
 
-  # Team reaches its users through team_members; a users field named no association, so its URL answered 500.
-  test "a team has no users panel" do
+  # Team lists its users as team_members; a users field named an association Team does not have.
+  test "a team's users URL answers 404, not 500" do
     sign_in User.create!(first_name: "Demo", last_name: "Admin", email: "panels-#{SecureRandom.hex(4)}@example.com",
       password: "secreto123", roles: {"admin" => true})
 
