@@ -36,4 +36,14 @@ class AssociationPanelsTest < ActionDispatch::IntegrationTest
       end
     end
   end
+
+  # Team reaches its users through team_members; a users field named no association, so its URL answered 500.
+  test "a team has no users panel" do
+    sign_in User.create!(first_name: "Demo", last_name: "Admin", email: "panels-#{SecureRandom.hex(4)}@example.com",
+      password: "secreto123", roles: {"admin" => true})
+
+    get "/avo/resources/teams/#{Team.create!(name: "Panels").to_param}/users"
+
+    assert_response :not_found
+  end
 end
