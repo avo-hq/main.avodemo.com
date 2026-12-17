@@ -1,6 +1,10 @@
 # Push API key, app name (from the Rails module) and env come from the
-# environment. This file only trims bot noise from the error inbox.
+# environment. This file only trims bot noise from the error inbox, and the
+# uptime monitor's calls to /up: four regions every minute, each one billed as
+# a request (AVO-2022).
 production:
+  ignore_actions:
+    - HealthController#show
   ignore_errors:
     - ActionController::InvalidAuthenticityToken
     - ActionController::BadRequest
