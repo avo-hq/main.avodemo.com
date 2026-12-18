@@ -6,19 +6,23 @@ class AiConnectorToolsTest < ActionDispatch::IntegrationTest
 
   test "a connection's owner can switch one of its tools off, and a colleague cannot" do
     owner = admin("owner")
+    colleague = admin("colleague")
     tool = Avo::Ai::Connector.create!(user: owner, server_url: "https://mcp.example.com", audience: "everyone")
       .connector_tools.create!(name: "search_docs", digest: "x")
     path = "/avo/resources/avo_ai/connector_tools/#{tool.to_param}"
-
-    sign_in admin("colleague")
-    patch path, params: {"avo/ai/connector_tool" => {policy: "off"}}
-    assert_response :forbidden
 
     sign_in owner
     get "#{path}/edit"
     assert_response :success
     patch path, params: {"avo/ai/connector_tool" => {policy: "off"}}
     assert_equal "off", tool.reload.policy
+
+    sign_in colleague
+    patch path, params: {"avo/ai/connector_tool" => {policy: "on"}}
+    assert_response :forbidden
+    # The MCP server asks the policy directly, without avo-ai's controller.
+    refute Avo::Authorization::AuthorizationService.authorize_action(colleague, tool, :update,
+      policy_class: Avo::Ai::ConnectorToolPolicy, raise_exception: false)
   end
 
   private
