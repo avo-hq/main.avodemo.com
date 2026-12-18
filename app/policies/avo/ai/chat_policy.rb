@@ -8,6 +8,8 @@ class Avo::Ai::ChatPolicy < Avo::Ai::BasePolicy
   def update? = owner?
   def destroy? = owner?
   def act_on? = owner?
+  # explicit_authorization hides the chat page's Messages table without it.
+  def view_transcript_messages? = owner?
 
   def debug_level
     user&.is_admin? ? :tools : :off
