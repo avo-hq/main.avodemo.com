@@ -36,4 +36,14 @@ class AssociationPanelsTest < ActionDispatch::IntegrationTest
       end
     end
   end
+
+  # Team lists its users as team_members; a users field named an association Team does not have.
+  test "a team's users URL answers 404, not 500" do
+    sign_in User.create!(first_name: "Demo", last_name: "Admin", email: "panels-#{SecureRandom.hex(4)}@example.com",
+      password: "secreto123", roles: {"admin" => true})
+
+    get "/avo/resources/teams/#{Team.create!(name: "Panels").to_param}/users"
+
+    assert_response :not_found
+  end
 end
