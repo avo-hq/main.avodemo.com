@@ -24,6 +24,7 @@ class Avo::Ai::ConnectorPolicy
   def act_on? = enabled?
 
   # Tool rows come from the server: the connection page's tools table offers no attach, detach or create.
+  def view_connector_tools? = show?
   def attach_connector_tools? = false
   def detach_connector_tools? = false
   def create_connector_tools? = false

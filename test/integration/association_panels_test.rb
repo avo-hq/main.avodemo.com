@@ -24,7 +24,8 @@ class AssociationPanelsTest < ActionDispatch::IntegrationTest
       "teams/#{team.to_param}" => %w[admin team_members reviews],
       "projects/#{Project.create!(name: "Panels", users_required: 10).to_param}" => %w[users comments reviews],
       "people/#{Person.create!(name: "Panels").to_param}" => %w[spouses],
-      "fish/#{Fish.create!(name: "Panels").to_param}" => %w[reviews]
+      "fish/#{Fish.create!(name: "Panels").to_param}" => %w[reviews],
+      "avo_ai/connectors/#{Avo::Ai::Connector.create!(user: user, server_url: "https://mcp.example.com").to_param}" => %w[connector_tools]
     }.each do |path, associations|
       get "/avo/resources/#{path}"
       frames = css_select("turbo-frame[id*='_field_show_']").to_h { [it["id"][/_field_show_(.+)\z/, 1], it["src"]] }
