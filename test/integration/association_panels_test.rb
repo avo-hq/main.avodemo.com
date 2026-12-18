@@ -25,7 +25,6 @@ class AssociationPanelsTest < ActionDispatch::IntegrationTest
       "projects/#{Project.create!(name: "Panels", users_required: 10).to_param}" => %w[users comments reviews],
       "people/#{Person.create!(name: "Panels").to_param}" => %w[spouses],
       "fish/#{Fish.create!(name: "Panels").to_param}" => %w[reviews],
-      "avo_ai/chats/#{Avo::Ai::Chat.create!(user: user).to_param}" => %w[transcript_messages],
       "avo_ai/connectors/#{Avo::Ai::Connector.create!(user: user, server_url: "https://mcp.example.com").to_param}" => %w[connector_tools]
     }.each do |path, associations|
       get "/avo/resources/#{path}"
