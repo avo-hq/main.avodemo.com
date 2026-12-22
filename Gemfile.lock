@@ -273,7 +273,7 @@ GEM
       json
     countries (8.1.0)
       unaccent (~> 0.3)
-    crass (1.0.9)
+    crass (1.0.10)
     csv (3.3.5)
     date (3.5.1)
     db_config (0.1.10)
