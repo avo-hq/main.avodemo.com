@@ -532,7 +532,7 @@ GEM
       marcel (>= 1.0, < 3)
       schematist (~> 1.1)
       zeitwerk (~> 2)
-    rubyzip (3.4.0)
+    rubyzip (3.9.0)
     schematist (1.1.0)
     securerandom (0.4.1)
     selenium-webdriver (4.54.0)
