@@ -13,5 +13,5 @@ class Avo::Ai::MessagePolicy < Avo::Ai::BasePolicy
 
   private
 
-  def owner? = user.present? && record.chat.user == user
+  def owner? = user.present? && record.is_a?(Avo::Ai::Message) && record.chat.user == user
 end
