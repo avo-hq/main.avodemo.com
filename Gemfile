@@ -93,8 +93,8 @@ gem 'dotenv-rails', groups: [ :development, :test ]
 
 gem "awesome_print"
 
-gem "avo-advanced", "3.35.14", source: "https://packager.dev/avo-hq/"
-gem "avo", "3.35.14"
+gem "avo-advanced", "3.35.15", source: "https://packager.dev/avo-hq/"
+gem "avo", "3.35.15"
 
 gem "view_component", "4.14.0"
 
