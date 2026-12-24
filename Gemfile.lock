@@ -7,10 +7,10 @@ GEM
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-ai (4.5.23)
+    avo-ai (4.5.24)
       avo (>= 4.5.27)
       avo-authorization (>= 4.5.4)
-      avo-licensing (>= 4.5.1)
+      avo-licensing (>= 4.5.2)
       commonmarker (>= 2.0)
       csv
       ruby_llm (~> 2.1)
@@ -246,8 +246,8 @@ GEM
     benchmark (0.5.0)
     bigdecimal (4.1.2)
     bindex (0.8.1)
-    bootsnap (1.24.6)
-      msgpack (~> 1.2)
+    bootsnap (1.27.1)
+      msgpack (~> 1.5)
     bugsnag (6.30.0)
       concurrent-ruby (~> 1.0)
     builder (3.3.0)
@@ -431,7 +431,7 @@ GEM
       racc (~> 1.4)
     observer (0.1.2)
     orm_adapter (0.5.0)
-    pagy (43.6.1)
+    pagy (43.8.3)
       json
       uri
       yaml
@@ -510,7 +510,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.0.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
