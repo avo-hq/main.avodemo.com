@@ -7,10 +7,10 @@ GEM
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-ai (4.5.23)
+    avo-ai (4.5.24)
       avo (>= 4.5.27)
       avo-authorization (>= 4.5.4)
-      avo-licensing (>= 4.5.1)
+      avo-licensing (>= 4.5.2)
       commonmarker (>= 2.0)
       csv
       ruby_llm (~> 2.1)
