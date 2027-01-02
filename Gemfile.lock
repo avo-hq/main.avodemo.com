@@ -280,7 +280,7 @@ GEM
       activerecord (>= 6.0)
       activesupport (>= 6.0)
       railties (>= 6.0)
-    debug (1.11.1)
+    debug (1.11.2)
       irb (~> 1.10)
       reline (>= 0.3.8)
     devise (5.0.4)
