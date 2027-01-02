@@ -189,7 +189,7 @@ GEM
       unaccent (~> 0.3)
     crass (1.0.10)
     date (3.5.1)
-    debug (1.11.0)
+    debug (1.11.2)
       irb (~> 1.10)
       reline (>= 0.3.8)
     devise (5.0.4)
